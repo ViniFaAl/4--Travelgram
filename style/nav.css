@@ -9,7 +9,7 @@ nav ul {
   list-style: none;
   display: flex;
   align-items: center;
-  gap: 24px;
+  gap: 1.5rem;
   padding-block: 8px;
 }
 
@@ -18,4 +18,19 @@ nav ul li:last-child img {
   height: 40px;
   object-fit: cover;
   border-radius: 50%;
+}
+
+@media (width <= 23.4375em) {
+  nav a:first-child img {
+    margin-right: auto;
+  }
+
+  nav ul {
+    display: flex;
+    gap: 1rem;
+  }
+
+  nav ul li:has(.desktop-only) {
+    display: none;
+  }
 }

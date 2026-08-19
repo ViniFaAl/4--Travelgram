@@ -15,7 +15,7 @@ header .container {
   gap: 32px;
 }
 
-.profile img{
+.profile img {
   width: 176px;
   height: 176px;
   object-fit: cover;
@@ -32,7 +32,6 @@ header .container {
   margin-bottom: 8px;
 }
 
-
 .info {
   list-style: none;
 
@@ -44,7 +43,42 @@ header .container {
 }
 
 .info li {
-    display: flex;
-    align-items: center;
-    gap: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+@media (width <= 23.4375em) {
+  :root {
+    --text-lg: bold 24px/125% var(--font-family);
+    --text-md: 14px/170% var(--font-family);
+  }
+
+  header .container {
+    display: grid;
+    grid-template-columns: auto;
+  }
+
+  .profile {
+    flex-direction: column;
+    
+    & img {
+      margin-bottom: 1rem;
+    }
+
+    & div {
+      max-width: 18.5rem;
+    }
+
+    & h1 {
+      margin-bottom: 0.5rem;
+    }
+
+    & p {
+      font: var(--text-md);
+      margin-bottom: 2rem;
+    }
+
+
+  }
 }

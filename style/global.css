@@ -45,3 +45,15 @@ a:hover {
 .bg-surface-color {
   background-color: var(--surfacec-color);
 }
+
+
+@media (width <= 23.4375em) {
+  
+  .px-1 {
+    padding-inline: 1rem;
+  }
+
+  .px-2 {
+    padding-inline: 2rem;
+  }
+}

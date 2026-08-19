@@ -1,12 +1,24 @@
 main {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 24px;
-    padding-block: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  padding-block: 24px;
 }
 
 main img {
-    width: 286px;
-    height: 286px;
+  width: 286px;
+  height: 286px;
+  object-fit: cover;
+}
+
+@media (width <= 23.4375em) {
+  main {
+    justify-content: center;
+  }
+
+  main img {
+    width: 328px;
+    height: 328px;
     object-fit: cover;
+  }
 }
